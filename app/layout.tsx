@@ -4,25 +4,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Ridhika Joshi — Software Engineer',
-  description: 'Ridhika Joshi is a software engineer building reliable cloud-powered data systems and thoughtful products. Explore her work, experience, and technical toolkit.',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+  description: 'Ridhika Joshi is a software engineer building reliable cloud-powered data systems and thoughtful products. Explore her work, experience, and technical toolkit.'
 }
 
 export const viewport: Viewport = {
